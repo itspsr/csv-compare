@@ -48,6 +48,12 @@ Summary counts represent records. Details show individual fields. Search narrows
 
 Run `node test.js` for parser and matching checks. Licensed under [MIT](LICENSE).
 
+## First test
+
+Compare yesterday’s inventory with today’s using SKU as the key. Change a quantity, remove one SKU and add another to check all three result types.
+
+[Try it in one minute](#try-it-in-one-minute) · [Explore more projects by Pratik Kumar](https://itspsr.github.io/projects.html#start-here)
+
 ## Support the project
 
 CSV Compare is free for everyone. If it saves you time, optional Bitcoin donations are welcome.
