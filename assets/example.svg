@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 394" font-family="Arial,sans-serif" fill="#152442">
+<rect width="660" height="394" rx="22" fill="#fff"/>
+<g font-size="19" font-weight="bold"><text x="32" y="45">Inventory changes</text><text x="488" y="45" fill="#68758c" font-size="16">5 rows → 5 rows</text></g>
+<g font-size="17" font-weight="bold">
+<rect x="30" y="70" width="194" height="53" rx="10" fill="#efedff"/><text x="70" y="103" fill="#5640bb">2 changed</text>
+<rect x="234" y="70" width="192" height="53" rx="10" fill="#d9fcf0"/><text x="294" y="103" fill="#06634a">1 added</text>
+<rect x="436" y="70" width="194" height="53" rx="10" fill="#ffeaeb"/><text x="486" y="103" fill="#a32f49">1 removed</text></g>
+<path stroke="#e4e9ef" d="M30 180H630M30 228H630M30 276H630M30 324H630"/>
+<g font-size="16" fill="#66728a"><text x="34" y="163">Product ID</text><text x="201" y="163">Field</text><text x="350" y="163">Old value</text><text x="512" y="163">New value</text></g>
+<g font-size="19"><text x="34" y="212">101<tspan x="34" dy="48">101</tspan><tspan x="34" dy="48">103</tspan><tspan x="34" dy="48">103</tspan></text>
+<text x="201" y="212">Price<tspan x="201" dy="48">Stock</tspan><tspan x="201" dy="48">Price</tspan><tspan x="201" dy="48">Stock</tspan></text>
+<text fill="#b52d4c" x="350" y="212">50,000<tspan x="350" dy="48">20</tspan><tspan x="350" dy="48">1,200</tspan><tspan x="350" dy="48">50</tspan></text>
+<text fill="#007454" font-weight="bold" x="512" y="212">48,000<tspan x="512" dy="48">18</tspan><tspan x="512" dy="48">1,500</tspan><tspan x="512" dy="48">40</tspan></text></g></svg>

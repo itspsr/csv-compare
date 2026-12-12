@@ -117,3 +117,4 @@ $('#save').onclick=()=>{
   a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
+if(location.hash==='#demo') document.querySelector('#demo').click()

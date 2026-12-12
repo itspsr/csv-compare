@@ -1,22 +1,24 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CSV Compare</title><link rel="stylesheet" href="style.css">
-<header><strong><i>⇄</i> CSV Compare</strong><small>● &nbsp; Offline · Files stay on this device</small></header>
-<main>
-<div class="bar"><h1>Compare files</h1><button id="demo">Try inventory demo</button><button id="clear">Reset</button></div>
-<div class="pair">
-<label>01 &nbsp; OLD FILE<b>Drop CSV or click to browse</b><input type="file" accept=".csv"></label>
-<label>02 &nbsp; NEW FILE<b>Drop CSV or click to browse</b><input type="file" accept=".csv"></label>
-</div>
-<div class="bar">Match by <select id="key" aria-label="ID column"></select>
-<label><input type="checkbox" id="trim"> Trim values</label>
-<label><input type="checkbox" id="fold"> Ignore case</label>
-<button id="run" disabled>Compare files →</button></div>
-<p role="status" id="msg"></p>
-<section hidden>
-<div id="stats"></div>
-<div class="bar"><h2>Record details</h2><input type="search" placeholder="Search IDs or values" aria-label="Search"><button id="save">↓ Export filtered CSV</button></div>
-<div class="scroll"><table><thead><tr><th>Status<th id="heading">ID<th>Column<th>Old value<th>New value</thead><tbody></tbody></table></div>
-<div class="bar"><span id="page"></span><button id="prev">Previous</button><button id="next">Next</button></div>
-</section></main>
-<script src="diff.js"></script><script src="app.js"></script></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Compare • Free offline CSV diff by ID</title>
+<meta name="description" content="Compare two CSV files by ID, see old and new values side by side and export filtered changes. Free open-source desktop browser extension.">
+<meta name="keywords" content="CSV compare, offline CSV diff, compare CSV by key, inventory reconciliation, CSV change tracker, Chrome extension">
+<link rel="canonical" href="https://itspsr.github.io/csv-compare/"><link rel="icon" href="assets/icon.png">
+<meta property="og:title" content="CSV Compare • Compare two files by ID"><meta property="og:image" content="https://itspsr.github.io/csv-compare/assets/icon.png">
+<link rel="stylesheet" href="home.css"></head>
+<body><header><nav><strong><img src="assets/icon.png" width="42" alt=""> CSV Compare</strong><a href="#install">Install</a><a href="https://github.com/itspsr/csv-compare">GitHub ↗</a></nav>
+<main><div><small>OPEN SOURCE &nbsp; / &nbsp; MIT LICENSE</small>
+<h1>Two CSVs.<br><em>What changed?</em></h1>
+<p>Match records by ID, even when the rows move. See every edited value side by side and export just the changes you need.</p>
+<a class="cta" href="compare.html">Compare files →</a> <a class="demo" href="compare.html#demo">Try inventory demo</a>
+<p class="note">Your files stay on your device. No signup or uploads.</p></div>
+<img class="preview" src="assets/example.svg" alt="Two inventory records changed, one was added and one removed. Laptop price fell from 50,000 to 48,000."></main></header>
+<section id="install"><small>DESKTOP EXTENSION</small><h2>Install for offline use</h2>
+<p>Manual installation targets for Chromium browsers. Individual builds have not been tested.</p>
+<div class="logos"><div><img src="assets/chrome.png" width="40" alt=""><b>Chrome</b><code>chrome://extensions</code></div><div><img src="assets/edge.png" width="40" alt=""><b>Edge</b><code>edge://extensions</code></div><div><img src="assets/brave.png" width="40" alt=""><b>Brave</b><code>brave://extensions</code></div><div><img src="assets/opera.png" width="40" alt=""><b>Opera</b><code>opera://extensions</code></div><div><img src="assets/vivaldi.png" width="40" alt=""><b>Vivaldi</b><code>vivaldi://extensions</code></div></div>
+<ol><li><a href="https://github.com/itspsr/csv-compare/archive/refs/heads/main.zip">Download the ZIP</a> and extract it to a permanent folder.</li>
+<li>Copy your browser’s address above into its address bar. Enable <b>Developer mode</b>.</li>
+<li>Choose <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>.</li>
+<li>Open CSV Compare from Extensions. Drop both files, choose the ID column and click <b>Compare files</b>.</li></ol>
+<p>Prefer to skip installation? Open <code>compare.html</code> from the extracted folder.</p></section>
+<footer><section><div><small>OPTIONAL DONATION</small><h2>Support CSV Compare</h2><p>Every feature is free. If this saved you time, you can send Bitcoin to the project author.</p><code>bc1qgragphxhay3882rktetftvtkwejewskmaxtj64</code></div><img src="assets/bitcoin.png" width="168" alt="Bitcoin donation QR code"></section></footer></body></html>

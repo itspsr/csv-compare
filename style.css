@@ -28,3 +28,4 @@ th{background:#e9eef6}
 .Changed td:first-child{color:#985800}
 .Removed td:first-child,.Changed td:nth-child(4){background:#fff0f1;color:#ab2640}
 .Added td:first-child,.Changed td:nth-child(5){background:#e4faf2;color:#076749}
+strong img{vertical-align:middle;border-radius:8px;margin-right:6px}

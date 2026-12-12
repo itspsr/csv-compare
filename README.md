@@ -1,28 +1,45 @@
-# CSV Compare
+<p align="center"><img src="assets/icon.png" width="84" alt=""></p>
+<h1 align="center">CSV Compare</h1>
+<p align="center">Offline CSV diff by ID · Open source · MIT · Manifest V3</p>
+<p align="center"><a href="https://itspsr.github.io/csv-compare/">Website</a> · <a href="https://itspsr.github.io/csv-compare/compare.html#demo">Interactive demo</a> · <a href="https://github.com/itspsr/csv-compare/archive/refs/heads/main.zip">Download ZIP</a> · <a href="#install">Install guide</a></p>
 
-Compare two CSV snapshots by ID in a browser tab. All processing stays in memory. No accounts, network calls, analytics, build tools or external dependencies.
+Compare two inventory exports, price lists or customer datasets. Rows can move and columns can change order. Match on a unique ID to find added, removed, modified and unchanged records.
 
-## Install on desktop Chrome or Edge
+<p align="center"><img src="assets/example.svg" width="660" alt="Inventory example with four changed cells across two products"></p>
 
-1. [Download the ZIP](https://github.com/itspsr/csv-compare/archive/refs/heads/main.zip) and extract it.
-2. Open `chrome://extensions` or `edge://extensions` and turn on Developer mode.
-3. Click **Load unpacked** and select the folder containing manifest.json. Keep that folder in place.
-4. Open CSV Compare from Extensions. You can also open index.html directly for standalone use.
+## Try it in one minute
 
-## Try the inventory demo
+1. Open the [inventory demo](https://itspsr.github.io/csv-compare/compare.html#demo) and select **Changed**.
+2. Search for **101**. The laptop price drops from 50,000 to 48,000 and stock from 20 to 18.
+3. Click **Export filtered CSV** to save those two fields. Clear the search to review the keyboard too.
 
-Click **Try inventory demo**. Two products changed, one was added, one was removed and two stayed the same. Select **Changed** to inspect four edits.
+## Install
 
-| Product ID | Column | Old value | New value |
-|---|---|---:|---:|
-|101|Price|50000|48000|
-|101|Stock|20|18|
-|103|Price|1200|1500|
-|103|Stock|50|40|
+Desktop targets for manual installation. These browsers have not been individually tested. Browser names and marks belong to their respective owners.
 
-Drop your own old and new files into their respective boxes. Choose a shared unique ID and click **Compare files**. Use the summary buttons to filter by record status. Search filters individual fields. Export includes all filtered pages. Formula-like values are prefixed with an apostrophe in exports.
+| Browser | Paste into the address bar |
+| --- | --- |
+| <img src="assets/chrome.png" width="26" alt=""> Chrome | <code>chrome://extensions</code> |
+| <img src="assets/edge.png" width="26" alt=""> Edge | <code>edge://extensions</code> |
+| <img src="assets/brave.png" width="26" alt=""> Brave | <code>brave://extensions</code> |
+| <img src="assets/opera.png" width="26" alt=""> Opera | <code>opera://extensions</code> |
+| <img src="assets/vivaldi.png" width="26" alt=""> Vivaldi | <code>vivaldi://extensions</code> |
+
+1. [Download the source ZIP](https://github.com/itspsr/csv-compare/archive/refs/heads/main.zip) and extract it. Keep the extracted folder in place.
+2. Open the address above for your browser and enable **Developer mode**.
+3. Select **Load unpacked** and choose the folder containing `manifest.json`.
+4. Open **CSV Compare** from the extensions menu. Drop the old and new files, choose a shared ID column and click **Compare files**.
+
+**Without installing** you can open `compare.html` directly from the extracted folder. Firefox and Safari do not have native packages here.
+
+## Privacy and exports
+
+The comparator runs locally without third-party scripts, accounts or a backend. It requests no host permissions. The hosted page needs a connection to load initially. Use the extracted files for offline work.
+
+Summary counts represent records. Details show individual fields. Search narrows the selected category, and CSV export includes all filtered pages. Formula-like values receive an apostrophe prefix.
 
 ## Matching rules
+
 
 - Use comma-separated UTF-8 files with unique headers. Quoted commas, doubled quotes and embedded line breaks are supported.
 - Row and column order can differ. Headers are trimmed. IDs match exactly, including leading zeros. Missing and duplicate IDs stop the comparison.
@@ -30,3 +47,11 @@ Drop your own old and new files into their respective boxes. Choose a shared uni
 - Very large files may slow the tab. Close the tab to discard the comparison. Downloaded reports remain on disk.
 
 Run `node test.js` for parser and matching checks. Licensed under [MIT](LICENSE).
+
+## Support the project
+
+CSV Compare is free for everyone. If it saves you time, optional Bitcoin donations are welcome.
+
+<img src="assets/bitcoin.png" width="180" alt="Bitcoin donation QR code">
+
+`bc1qgragphxhay3882rktetftvtkwejewskmaxtj64`
