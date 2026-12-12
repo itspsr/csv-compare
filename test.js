@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict')
+const {parse,compare}=require('./diff')
+const old=parse('id,name\r\n001,"A, B"\r\n2,"line\n""two"""')
+assert.equal(old.rows[1][1],'line\n"two"')
+assert.deepEqual(compare(old,parse('name,id\n"line\n""two""",2\n"A, B",001'),'id').counts,
+  {Changed:0,Added:0,Removed:0,Unchanged:2})
+assert.throws(()=>compare(old,parse('id\na\na'),'id'),/duplicate/)
+assert.throws(()=>compare(old,parse('id,x\n,1'),'id'),/missing/)
+assert.throws(()=>parse('a,b\n1'))
+assert.throws(()=>parse('a,a'))
+assert.throws(()=>parse('a\n"oops'))
+assert.equal(compare(old,parse('id,name,x\n001,"A, B",'),'id').counts.Changed,1)

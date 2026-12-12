@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV Compare</title><link rel="stylesheet" href="style.css">
+<header><strong><i>⇄</i> CSV Compare</strong><small>● &nbsp; Offline · Files stay on this device</small></header>
+<main>
+<div class="bar"><h1>Compare files</h1><button id="demo">Try inventory demo</button><button id="clear">Reset</button></div>
+<div class="pair">
+<label>01 &nbsp; OLD FILE<b>Drop CSV or click to browse</b><input type="file" accept=".csv"></label>
+<label>02 &nbsp; NEW FILE<b>Drop CSV or click to browse</b><input type="file" accept=".csv"></label>
+</div>
+<div class="bar">Match by <select id="key" aria-label="ID column"></select>
+<label><input type="checkbox" id="trim"> Trim values</label>
+<label><input type="checkbox" id="fold"> Ignore case</label>
+<button id="run" disabled>Compare files →</button></div>
+<p role="status" id="msg"></p>
+<section hidden>
+<div id="stats"></div>
+<div class="bar"><h2>Record details</h2><input type="search" placeholder="Search IDs or values" aria-label="Search"><button id="save">↓ Export filtered CSV</button></div>
+<div class="scroll"><table><thead><tr><th>Status<th id="heading">ID<th>Column<th>Old value<th>New value</thead><tbody></tbody></table></div>
+<div class="bar"><span id="page"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+</section></main>
+<script src="diff.js"></script><script src="app.js"></script></html>
